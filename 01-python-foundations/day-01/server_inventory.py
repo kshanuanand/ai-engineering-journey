@@ -19,9 +19,9 @@ def get_server_summary():
   for server in servers:
     if server['status'] == 'ACTIVE':
       server_active += 1
-    if server['status'] == 'STOPPED':
+    elif server['status'] == 'STOPPED':
       server_stopped += 1
-    if server['status'] == 'ERROR':
+    elif server['status'] == 'ERROR':
       server_error += 1
     if server['cpu'] >= 8:
       high_cpu_server.append(server['name'])
