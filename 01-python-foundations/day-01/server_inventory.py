@@ -23,9 +23,7 @@ def get_server_summary():
       server_summary['error'] += 1
     if server['cpu'] >= 8:
       high_cpu_server.append(server['name'])
-  server_summary['stopped'] = server_stopped
-  server_summary['active'] = server_active
-  server_summary['error'] = server_error
+
   server_summary['total'] = len(servers)
   return high_cpu_server, server_summary
 
