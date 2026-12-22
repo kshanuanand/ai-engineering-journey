@@ -28,7 +28,7 @@ def get_server_summary():
       high_cpu_server.append(server['name'])
   server_summary['stopped'] = server_stopped
   server_summary['active'] = server_active
-
+get_server_summary()
 println(f'Total Servers: {total_servers}')
 println(f'Active Servers: {server_active}')
 println(f'Stopped Servers: {server_stopped}')
