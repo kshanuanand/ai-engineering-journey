@@ -8,31 +8,37 @@ servers = [
 import json
 # Write your logic below
 
-server_summary = {}
 server_summary['total'] = len(servers)
-server_summary['stopped'] = 0
-server_summary['active'] = 0
-server_stopped = 0
-server_active = 0
-server_error = 0
 high_cpu_server = []
 def get_server_summary():
+  server_summary = {}
+  server_summary['stopped'] = 0
+  server_summary['active'] = 0
+  server_stopped = 0
+  server_active = 0
+  server_error = 0
   for server in servers:
-    if server['status'] = 'ACTIVE':
-      server_active++
-    if server['status'] = 'STOPPED':
-      server_stopped++
-    if server['status'] = 'ERROR':
-      server_error++
+    if server['status'] == 'ACTIVE':
+      server_active += 1
+    if server['status'] == 'STOPPED':
+      server_stopped += 1
+    if server['status'] == 'ERROR':
+      server_error += 1
     if server['cpu'] >= 8:
       high_cpu_server.append(server['name'])
   server_summary['stopped'] = server_stopped
   server_summary['active'] = server_active
-get_server_summary()
+  return server_summary
+
 println(f'Total Servers: {total_servers}')
 println(f'Active Servers: {server_active}')
 println(f'Stopped Servers: {server_stopped}')
 println()
 println(f'High CPU Servers: {" ".join(high_cpu_servers)}')
 println()
-print(json.dumps(server_summary, indent=4))
+print(json.dumps(get_server_summary(), indent=4))
+
+
+
+
+
