@@ -1,14 +1,14 @@
 import json
 
-file_name = intput("Enter filename: ").strip()
+file_name = input("Enter filename: ").strip()
 
 try:
     with open(file_name, "r", encoding="utf-8") as file:
         data = json.load(file)
-except fileNotFoundError:
+except FileNotFoundError:
     print(f"ERROR: {file_name} not found")
-except JSONDecodeError:
-    print(f"Error: Invalid JSON format")
+except json.JSONDecodeError:
+    print("Error: Invalid JSON format")
 else:
     servers = data.get('servers')
     print(f"{len(servers)} servers loaded succesfully")
