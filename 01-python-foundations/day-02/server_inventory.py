@@ -20,13 +20,13 @@ active_servers = [server.get("name") for server in servers if server.get("status
 big_cpu = [server.get("name") for server in servers if server.get("cpu") >= 8]
 big_ram = [server.get("name") for server in servers if server.get("memory") >= 16]
 server_summary = {}
+valid_status_list = ['ACTIVE', 'STOPPED', 'ERROR']
 server_summary["total"] = len(servers)
-server_summary["active"] = len(active_servers)
 for server in servers:
     server_status = server.get("status")
-    if server_status.lower() not in server_summary:
-        server_summary[server_status.lower()] = 0
-    if server_status != "" and server_status is not None and server_status != "ACTIVE":
+    if server_status != "" and server_status is not None and server_status in valid_status_list:
+        if server_status.lower() not in server_summary:
+            server_summary[server_status.lower()] = 0
         server_summary[server_status.lower()] += 1
 
 with open("server_summary.json", "w", encoding="utf-8") as file:
