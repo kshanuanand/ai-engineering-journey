@@ -3,6 +3,7 @@ from server_management import (
     get_stopped_servers,
     get_server_count,
     get_status_summary
+    Server
 )
 
 import sys
@@ -26,3 +27,19 @@ print(f'Active servers: {get_active_servers(servers)}')
 print(f'Stopped servers: {get_stopped_servers(servers)}')
 print('Status summary:')
 print(f'{json.dumps(get_status_summary(servers), indent=4)}')
+
+cServers = [
+    Server("prod01", 8, 16, "ACTIVE"),
+    Server("prod02", 4, 8, "STOPPED"),
+    Server("prod03", 16, 32, "ACTIVE")
+]
+
+for theServer in cServers:
+    print(f"{theServer.get_details()}")
+
+the_active_servers = [theServer.name for theServer in cServers if theServer.is_active()]
+print(f"Active Servers: {the_active_servers}")
+the_high_cpu_servers = [theServer.name for theServer in cServers if theServer.has_high_cpu()]
+print(f"High CPU servers: {the_high_cpu_servers}")
+the_high_memory_servers = [theServer.name for theServer in cServers if theServer.has_high_memory()]
+print(f"High memory servers: {the_high_cpu_servers}")
