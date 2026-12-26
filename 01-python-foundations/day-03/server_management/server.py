@@ -18,4 +18,4 @@ class Server:
         return self.memory is not None and isinstance(self.memory, int) and self.memory >= 16
 
     def get_details(self):
-        return f"{self.name}: CPU={self.cpu}, RAM={self.memory}"
+        return f"{self.name}: CPU={self.cpu}, RAM={self.memory}, STATUS={self.status}"
