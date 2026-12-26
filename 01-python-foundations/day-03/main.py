@@ -6,7 +6,7 @@ from server_management import (
 )
 
 import sys
-from pathlib import Path
+import json
 
 file_name = "servers.json"
 try:
