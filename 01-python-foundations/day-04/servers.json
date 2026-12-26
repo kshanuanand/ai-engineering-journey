@@ -1,0 +1,34 @@
+{
+    "servers": [
+        {
+            "name":"prod01",
+            "cpu": 8,
+            "memory": 16,
+            "status": "ACTIVE"
+        },
+        {
+            "name":"prod02",
+            "cpu": 4,
+            "memory": 8,
+            "status": "STOPPED"
+        },
+        {
+            "name":"prod03",
+            "cpu": 16,
+            "memory": 32,
+            "status": "ACTIVE"
+        },
+        {
+            "name":"dev01",
+            "cpu": 2,
+            "memory": 4,
+            "status": "ACTIVE"
+        },
+        {
+            "name":"dev02",
+            "cpu": 4,
+            "memory": 8,
+            "status": "ERROR"
+        }
+    ]
+}

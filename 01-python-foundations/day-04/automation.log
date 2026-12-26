@@ -1,0 +1,19 @@
+2026-12-26 13:02:24,547 - INFO - Script execution started.
+2026-12-26 13:02:24,548 - ERROR - Could not find the file servers.json
+2026-12-26 13:02:24,548 - INFO - Script execution completed
+2026-12-26 18:32:56,479 - INFO - Script execution started.
+2026-12-26 18:32:56,481 - ERROR - Invalid JSON format
+2026-12-26 18:32:56,481 - INFO - Script execution completed
+2026-12-26 13:05:12,192 - INFO - Script execution started.
+2026-12-26 13:05:12,192 - ERROR - Invalid JSON format
+2026-12-26 13:05:12,192 - INFO - Script execution completed
+2026-12-26 18:35:41,919 - INFO - Script execution started.
+2026-12-26 18:35:41,923 - INFO - Inventory loaded succesfully.
+2026-12-26 18:35:41,924 - INFO - Script execution completed
+2026-12-26 13:08:03,045 - INFO - Script execution started.
+2026-12-26 13:08:03,045 - INFO - Inventory loaded succesfully.
+2026-12-26 13:08:03,045 - INFO - Total servers: 5
+2026-12-26 13:08:03,045 - INFO - Active servers: 3
+2026-12-26 13:08:03,045 - INFO - Stopped servers: 1
+2026-12-26 13:08:03,045 - WARNING - Servers, prod01,prod03 has high cpu.
+2026-12-26 13:08:03,106 - INFO - Script execution completed
